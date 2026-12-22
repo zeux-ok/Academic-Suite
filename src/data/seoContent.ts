@@ -1,6 +1,6 @@
 import type { ToolNavItem, ToolSeoContent, ToolSlug } from '../types/tools';
 
-export const BASE_SITE_URL = 'https://campustoolkit.workers.dev/';
+export const BASE_SITE_URL = 'https://campustoolkit.examphotokit.workers.dev/';
 
 export const TOOL_ITEMS: ToolNavItem[] = [
   {
